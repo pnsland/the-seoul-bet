@@ -341,7 +341,8 @@ a { color: inherit; }
   color: var(--gold);
 }
 .reading p { margin: 0 0 1.05em; }
-.reading p:first-of-type::first-letter {
+.reading__kicker + p::first-letter,
+.reading h2.chapter-title + p::first-letter {
   float: left;
   font-size: 4.1em;
   line-height: .82;
